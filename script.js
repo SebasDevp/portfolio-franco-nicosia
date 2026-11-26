@@ -1934,7 +1934,7 @@ window.addEventListener('resize',()=>{
     {id:'1239700549',title:'Reel 04 — Franco Nicosia'},
     {id:'1239703256',title:'Reel 05 — Franco Nicosia'},
     {id:'1239702929',title:'Reel 06 — Franco Nicosia'},
-    {id:'1239705189',title:'Reel 07 — Franco Nicosia'}
+    {id:'1250453005',title:'Reel 07 — Expo Rosario Nov26'}
   ];
 
   let activeIndex=0;
